@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "314105366279",
+    "firebase_url": "https://onlinevotingsystem-426bd-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "onlinevotingsystem-426bd",
+    "storage_bucket": "onlinevotingsystem-426bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314105366279:android:326bd01d99bc10ccfc27a2",
+        "android_client_info": {
+          "package_name": "com.example.onlinevotingsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxo0sgR2N-_3KeVbODoHteTChuLj9jVpo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
